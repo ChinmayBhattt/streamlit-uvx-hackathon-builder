@@ -1,0 +1,27 @@
+Category|Sub_Category|Detail|Start_Date|End_Date|Location
+Contact_Info|Name|Chinmay Bhatt|||
+Contact_Info|Phone|+91 8852924002|||
+Contact_Info|Email|chinmaybhatt26@gmail.com|||
+Contact_Info|LinkedIn|linkedin.com/in/chinmaybhattt|||
+Contact_Info|GitHub|github.com/chinmaybhattt|||
+Summary|Statement|I have hands-on experience working with Agentic AI and building AI agent–based tools. I’ve created automated systems such as mail automation, Google Sheet–based data workflows, and custom AI chatbots that interact smoothly with stored information. I enjoy developing intelligent workflows that reduce manual work and make processes faster and smarter.|||
+Education|Degree|BTech - Bachelor of Technology in Artificial Intelligence and Data Science|Jul 2023|Apr 2024|Jaipur, India
+Education|Institution|Arya College of Engineering And IT|Jul 2023|Apr 2024|Jaipur, India
+Education|School|GOVT. MAHARAWAL SR. SEC. SCHOOL DUNGARPUR|||Dungarpur
+Education|Branch|PCM(Math Science)|||Dungarpur
+Education|Percentile|73.80|||  <-- Line 12 in this file
+Skills|Concept|Agentic AI, SEO|||
+Skills|Language|C++, Python|||
+Skills|Tool|Git/GitHub, OpenRocket, Wordpress, n8n|||
+Project|Name|Mail-Automation-AI-Agent|Aug 2025|Sep 2025|
+Project|Details|When chat message received – chat trigger node – AI Agent – LLM, tools and memory – Google Gemini Chat Model – LLM used for reasoning – Simple Memory – Send a message in Gmail – sends email through Gmail OAuth2|Aug 2025|Sep 2025|
+Project|Name|TrinetraOne-OpenRocket|Aug 2023|Nov 2024|
+Project|Details|TrinetraOne is a custom-designed rocket created using the OpenRocket simulation software. This project demonstrates the capabilities of advanced rocket simulations and design. Showcases a virtual rocket model built with precision, designed for optimal aerodynamics and high performance. This project highlights the integration of modern tools in rocket science.|Aug 2023|Nov 2024|
+Experience|Role|Hack Arya Verse Coordinator|Apr 2025|Apr 2025|Arya Hackathon Club
+Experience|Details|Led the technical and design aspects of the Hack Arya Verse event. Coordinated with team members to manage event execution and participant support. Contributed to planning, branding, and smooth on-ground operations.|Apr 2025|Apr 2025|Arya Hackathon Club
+Experience|Role|Rocket Design And Aerodynamics Analysis|Mar 2022|Present|OpenRocket
+Experience|Details|Simulated rocket flights to analyze trajectory, altitude, and stability. Adjusted parameters like engine type, weight, and center of gravity to improve flight performance|Mar 2022|Present|OpenRocket
+Experience|Role|Technical Documentation|Mar 2022|Present|OpenRocket
+Experience|Details|Documented design and simulation results for better understanding and refinement. Created reports summarizing key findings and design improvements. Documented system configurations and procedures for knowledge sharing within the team|Mar 2022|Present|OpenRocket
+Experience|Role|Custom Rocket Models|Mar 2022|Present|OpenRocket
+Experience|Details|Created custom rocket models with different dimensions and configurations. Experimented with nose cones, fins, and body tube designs to optimize performance.|Mar 2022|Present|OpenRocket
